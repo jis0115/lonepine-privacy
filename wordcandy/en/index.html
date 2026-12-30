@@ -14,7 +14,7 @@
 </head>
 <body>
 <h1>Word Candy Privacy Policy</h1>
-<p>Effective date: December 29, 2026</p>
+<p>Effective date: December 30, 2026</p>
 <p><a href="../" lang="ko">한국어</a></p>
 
 <p class="summary"><strong>The developer of Word Candy does not collect personal information.</strong><br>
@@ -34,20 +34,20 @@ However, if a parent types a name or similar details into the short note to the 
 <p><strong>Learning records</strong></p>
 <ul>
   <li>The chosen school year, the difficulty of each stage (easy, normal, hard), and how many rounds in a row were all correct</li>
-  <li>For each word: how many times it was answered right and wrong, the date it was first answered right, the date it was completed, the dates it was missed, the date to review it, and whether it has been fully learned (shown in "My word dictionary" and used to bring words back for review)</li>
+  <li>For each word: how many times it was answered right and wrong, the date it was first answered right, the date it was completed, the dates it was missed, the date to review it, the dates it moved up a review step, and whether it has been fully learned (shown in "My word dictionary" and used to bring words back for review)</li>
   <li>How far each word on the word trees has grown and the date it last grew, and the names of recently grown trees (up to 12)</li>
   <li>The numbers and dates of recently missed questions (up to 60), and the numbers of the questions shown in the last few rounds (used so that the same question does not come up again right away, and added to the problem report email)</li>
   <li>The date of each 2-minute skill check, its starting difficulty, the numbers of the questions shown and whether they were answered right, and the number of words collected by then (used to compare "then" and "now" in the parent area)</li>
   <li>For a skill check that has not been finished: its date, its starting difficulty, the numbers of the questions chosen, and whether the ones answered so far were right (used so that the check can be continued on the same day even if the app closes)</li>
   <li>The number of questions solved each day, the number answered right the first time, the best 1-minute challenge score, and whether a 1-minute challenge was played to the end</li>
-  <li>The question numbers of the "3 words to use in today's conversation" in the parent area, and the right/wrong marks tapped by the parent</li>
+  <li>The question numbers of the "3 words to use in today's conversation" in the parent area, the right/wrong marks tapped by the parent, and the review state before the first tap (used to undo a mistaken tap)</li>
 </ul>
 <p><strong>Play records</strong></p>
 <ul>
   <li>The number of stars collected and stars exchanged for clothes, the number of stickers, and how many times sticker friends have visited</li>
   <li>The clothes owned and worn by the candy friend Donggeuri, and the sticker friend walking along</li>
   <li>The days with an attendance stamp and the number of stamps, the current and longest number of days played in a row, and the last day "today's round" was finished</li>
-  <li>For each day, whether the child played, how many rounds were finished and whether the gift was received, and this week's challenge</li>
+  <li>For each day, whether the child played, how many rounds were finished and whether the gift was received; the last day the child played; and this week's challenge and the one given just before it (used to continue a challenge if the device date was changed by mistake and then set back)</li>
   <li>The time played each day and any extra time given by a grown-up</li>
 </ul>
 <p><strong>Things set by a parent, and settings</strong></p>
@@ -68,11 +68,12 @@ If you use the device maker's data transfer feature when moving to a new device,
 
 <h2>3. How long records are kept and how to delete them</h2>
 <ul>
-  <li>Daily records (questions solved, questions answered right the first time, best scores, whether a 1-minute challenge was played to the end, time played, rounds finished, gifts) are deleted automatically after 30 days, when the app is opened.</li>
-  <li>Only the last 14 days of dates for missed words and missed questions are used. Dates older than 14 days are deleted the next time a question is missed.</li>
-  <li>This week's challenge is replaced when the week changes. The "words to use in today's conversation" are replaced when the parent area is opened on another day.</li>
+  <li>Daily records (whether the child played, questions solved, questions answered right the first time, best scores, whether a 1-minute challenge was played to the end, time played and extra time given by a grown-up, rounds finished, gifts) are deleted automatically after 30 days, when the app is newly started. However, on a day when the app is started after a long break, or when the device date has suddenly jumped forward, some records older than 30 days may remain. After the app has been used that day, they are deleted when the app is newly started on another day.</li>
+  <li>Only the last 14 days of dates for missed words and missed questions are used. Dates older than 14 days are deleted the next time a question is missed. The dates a word moved up a review step are also deleted after 14 days, the next time a review word is answered right. These dates, too, may remain on a day when the app is used after a long break or when the device date has suddenly jumped forward. They are deleted when a question is missed or a review word is answered right on another day after that.</li>
+  <li>This week's challenge is replaced when the week changes. The "words to use in today's conversation" are replaced when the parent area is opened on another day. Only one earlier challenge is kept, and it is replaced the next time the challenge changes.</li>
   <li>An unfinished skill check is deleted as soon as the check is finished, or when the child quits it and returns to the home screen. If the app was closed and the day has changed, it is no longer used and is deleted the next time a skill check is taken.</li>
   <li>When a parent writes a new note, the earlier one is deleted.</li>
+  <li>On Android, when you send the "Last 7 days picture", the last picture sent stays in the app's temporary storage. It is replaced when you send a new one, stays even if an added child is removed, and is deleted when you delete the app or clear the app's storage. The device may also delete it earlier to free up space.</li>
   <li>Attendance stamps, skill check results, stars, stickers, clothes, the word dictionary, the word trees and the results of one-time tries are not deleted automatically. They stay until you delete them in one of the ways below.</li>
   <li>Removing an added child in the parent area deletes all of that child's records. The records of the first child, and things shared by all children (the purchase, how many times locked stages have been tried, the parent PIN and the sound settings), are deleted when you delete the app or clear its data.</li>
 </ul>
@@ -117,6 +118,14 @@ The parent area opens only after a grown-up check, and problem reports and sendi
 
 <h2>9. Changes to this policy</h2>
 <p>If the app's features or this policy change, we will post the changes and their effective date on this page before they take effect.</p>
+
+<h3>Changes on December 30, 2026 (from app version 1.0.0, build 20)</h3>
+<ul>
+  <li>To keep records from being deleted because of a wrong date, the app may not delete all old records right away on a day when it is started after a long break or when the device date has suddenly jumped forward. It deletes them when the app is used on another day after that.</li>
+  <li>The weekly challenge given just before the current one is now saved on the device. Only one is kept.</li>
+  <li>We added records that were already saved only on the device but were missing from this page: the dates a word moved up a review step, the review state before the first right/wrong tap, the last day the child played, and, on Android, the last picture sent.</li>
+  <li>No new information is collected or sent anywhere. Permissions are unchanged.</li>
+</ul>
 
 <h3>Changes on December 29, 2026 (from app version 1.0.0)</h3>
 <ul>
